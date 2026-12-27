@@ -1,0 +1,15 @@
+export(cron_compare)
+export(cron_explain)
+export(cron_matches)
+export(cron_next)
+export(cron_parse)
+export(cron_prev)
+export(cron_seq)
+export(cron_valid)
+
+S3method(as.character,cronexpr)
+S3method(format,cronexpr)
+S3method(print,cron_comparison)
+S3method(print,cronexpr)
+
+importFrom(stats,setNames)

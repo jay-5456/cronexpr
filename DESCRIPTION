@@ -1,0 +1,19 @@
+Package: cronexpr
+Title: Parse, Validate, Explain, and Evaluate Cron Expressions
+Version: 0.1.0
+Authors@R:
+    person("Jayesh", "Naphade", email = "jnaphade12@gmail.com", role = c("aut", "cre"))
+Description: Provides a pure-R toolkit for parsing, validating, explaining,
+    matching, comparing, and scheduling standard five-field 'cron' expressions
+    and '@' shorthands. Supports named months and weekdays, lists, ranges,
+    steps, both 'Vixie' OR and strict AND day-of-month/day-of-week matching
+    modes, leap years, and time zone aware daylight saving time transitions
+    using a fast calendar-jumping search with no external package dependencies.
+License: MIT + file LICENSE
+URL: https://github.com/jay-5456/cronexpr
+BugReports: https://github.com/jay-5456/cronexpr/issues
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: stats
+Language: en-US
+NeedsCompilation: no

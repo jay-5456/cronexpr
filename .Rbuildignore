@@ -1,0 +1,5 @@
+^cron-comments\.md$
+^README\.md$
+^\.Rproj\.user$
+\.Rproj$
+^\.git
